@@ -1,0 +1,15 @@
+{
+    "key.misaka-mod.sort_inventory": "一键整理",
+    "key.misaka-mod.peek_container": "查看容器内容",
+    "key.category.minecraft.misaka-mod": "misaka-mod",
+
+    "screen.misaka-mod.config.entry": "misaka 设置",
+    "screen.misaka-mod.config.title": "misaka-mod 设置",
+
+    "config.misaka-mod.elytra_slot": "额外鞘翅栏",
+    "config.misaka-mod.totem_slot": "额外不死图腾栏",
+    "config.misaka-mod.potion_stack": "药水堆叠修改",
+    "config.misaka-mod.potion_stack_size": "药水堆叠数量",
+    "config.misaka-mod.totem_stack": "不死图腾堆叠修改",
+    "config.misaka-mod.totem_stack_size": "不死图腾堆叠数量"
+}

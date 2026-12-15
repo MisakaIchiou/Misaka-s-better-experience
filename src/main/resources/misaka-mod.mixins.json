@@ -1,0 +1,21 @@
+{
+	"required": true,
+	"package": "com.example.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"ExampleMixin",
+		"FurnaceDataAccessor",
+		"BrewingStandDataAccessor",
+		"ItemStackMixin",
+		"InventoryMenuMixin",
+		"PlayerTotemMixin",
+		"ArmorSlotMixin",
+		"GameModeChangeMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

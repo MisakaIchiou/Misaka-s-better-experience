@@ -1,0 +1,41 @@
+[22:40:29] [main/INFO]: [STDOUT]: PASS chest tint #ffa87840
+[22:40:29] [main/INFO]: [STDOUT]: PASS trapped chest tint #ffa87840
+[22:40:29] [main/INFO]: [STDOUT]: PASS copper chest tint #ffd07a56
+[22:40:29] [main/INFO]: [STDOUT]: PASS exposed copper chest tint #ffb88a70
+[22:40:29] [main/INFO]: [STDOUT]: PASS weathered copper chest tint #ff6fa882
+[22:40:29] [main/INFO]: [STDOUT]: PASS oxidized copper chest tint #ff58a898
+[22:40:29] [main/INFO]: [STDOUT]: PASS waxed copper chest tint #ffd07a56
+[22:40:29] [main/INFO]: [STDOUT]: PASS waxed oxidized copper chest tint #ff58a898
+[22:40:29] [main/INFO]: [STDOUT]: PASS ender chest tint #ff183b34
+[22:40:29] [main/INFO]: [STDOUT]: PASS furnace tint #ffc6c6c6
+[22:40:29] [main/INFO]: [STDOUT]: PASS blast furnace tint #ffc6c6c6
+[22:40:29] [main/INFO]: [STDOUT]: PASS smoker tint #ffc6c6c6
+[22:40:29] [main/INFO]: [STDOUT]: PASS brewing stand tint #ffc6c6c6
+[22:40:29] [main/INFO]: [STDOUT]: PASS dispenser tint #ffc6c6c6
+[22:40:29] [main/INFO]: [STDOUT]: PASS dropper tint #ffc6c6c6
+[22:40:29] [main/INFO]: [STDOUT]: PASS hopper default tint #ff808080
+[22:40:29] [main/INFO]: [STDOUT]: PASS barrel default tint #ff808080
+[22:40:29] [main/INFO]: [STDOUT]: PASS furnace stone panel
+[22:40:29] [main/INFO]: [STDOUT]: PASS brewing stone panel
+[22:40:29] [main/INFO]: [STDOUT]: PASS dispenser stone panel
+[22:40:29] [main/INFO]: [STDOUT]: PASS chest not stone panel
+[22:40:29] [main/INFO]: [STDOUT]: PASS hopper not stone panel
+[22:40:29] [main/INFO]: [STDOUT]: PASS dispenser 3x3 54x54
+[22:40:29] [main/INFO]: [STDOUT]: PASS dispenser slot 4 at (18,18)
+[22:40:29] [main/INFO]: [STDOUT]: PASS dropper 3x3 54x54
+[22:40:29] [main/INFO]: [STDOUT]: PASS furnace layout 78x54
+[22:40:29] [main/INFO]: [STDOUT]: PASS furnace input at (0,0)
+[22:40:29] [main/INFO]: [STDOUT]: PASS furnace fuel at (0,36)
+[22:40:29] [main/INFO]: [STDOUT]: PASS furnace result at (60,18)
+[22:40:29] [main/INFO]: [STDOUT]: PASS blast furnace layout 78x54
+[22:40:29] [main/INFO]: [STDOUT]: PASS smoker layout 78x54
+[22:40:29] [main/INFO]: [STDOUT]: PASS brewing layout 103x62
+[22:40:29] [main/INFO]: [STDOUT]: PASS brewing fuel at (0,3)
+[22:40:29] [main/INFO]: [STDOUT]: PASS brewing ingredient at (62,3)
+[22:40:29] [main/INFO]: [STDOUT]: PASS brewing potion 1 at (39,37)
+[22:40:29] [main/INFO]: [STDOUT]: PASS brewing potion 2 at (62,44)
+[22:40:29] [main/INFO]: [STDOUT]: PASS brewing potion 3 at (85,37)
+[22:40:29] [main/INFO]: [STDOUT]: PASS chest default 9x3 162x54
+[22:40:29] [main/INFO]: [STDOUT]: PASS hopper default 5x1 90x18
+[22:40:29] [main/INFO]: [STDOUT]: PASS stats codec
+[22:40:29] [main/INFO]: [STDOUT]: ALL PASS

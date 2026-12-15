@@ -1,0 +1,19 @@
+{
+	"required": true,
+	"package": "com.example.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ExampleClientMixin",
+		"InventoryScreenMixin",
+		"TooltipRenderMixin",
+		"ContainerInputMixin",
+		"CreativeScreenMixin",
+		"HumanoidMobRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

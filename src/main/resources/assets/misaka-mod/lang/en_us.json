@@ -1,0 +1,15 @@
+{
+  "key.misaka-mod.sort_inventory": "Sort Inventory",
+  "key.misaka-mod.peek_container": "Peek Container",
+  "key.category.minecraft.misaka-mod": "misaka-mod",
+
+  "screen.misaka-mod.config.entry": "misaka Settings",
+  "screen.misaka-mod.config.title": "misaka-mod Settings",
+
+  "config.misaka-mod.elytra_slot": "Extra Elytra Slot",
+  "config.misaka-mod.totem_slot": "Extra Totem Slot",
+  "config.misaka-mod.potion_stack": "Potion Stacking",
+  "config.misaka-mod.potion_stack_size": "Potion Stack Size",
+  "config.misaka-mod.totem_stack": "Totem Stacking",
+  "config.misaka-mod.totem_stack_size": "Totem Stack Size"
+}
